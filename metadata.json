@@ -1,0 +1,7 @@
+{
+  "name": "Idea Catcher",
+  "description": "A mobile-first app to capture voice memos, transcribe them, and collaboratively analyze ideas using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
